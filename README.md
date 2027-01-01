@@ -1,4 +1,4 @@
-# DSA in Python
+# DSA in Java
 
 Python solutions to array data structures and algorithms problems.
 
